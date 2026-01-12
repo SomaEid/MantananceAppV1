@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Speed Company</title>
+    <link rel="icon" type="image/x-icon" href="~/Favicon.png" />
+    <link rel="stylesheet" href="~/lib/bootswatch/sandstone/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/lib/sweetalert2/sweetalert2.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MantananceAppV1.styles.css" asp-append-version="true" />
+    @RenderSection("Styles", required: false) 
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <span class="d-inline-flex align-items-center">
+                        <img src="~/images/icons8-space-shuttle-takeoff-solid-96.png" width="25" height="25" class="me-1 rounded-circle" />
+                        Speed Company
+                    </span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+
+                    <!-- Left side menu -->
+                    <ul class="navbar-nav">
+                        @if (User.Identity.IsAuthenticated && !(ViewData["IsLoginPage"] as bool? ?? false))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-success" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            </li>
+    
+                            @* روابط Admin تظهر فقط للـ Admin *@
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-success" asp-area="" asp-controller="Gallery" asp-action="Create">Add New Item</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link text-success" asp-area="" asp-controller="Role" asp-action="AdminsTable">Admin Actions</a>
+                                </li>
+                            }
+                        }
+                    </ul>
+
+                    <!-- Right side menu -->
+                    <ul class="navbar-nav ms-auto">
+
+                        @if (User.Identity.IsAuthenticated && !(ViewData["IsLoginPage"] as bool? ?? false))
+                        {
+                            <li class="nav-item d-flex align-items-center">
+                                <span class="nav-link text-dark">Welcome, @User.Identity.Name</span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link text-danger" asp-area="" asp-controller="Account" asp-action="Logout">Logout</a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-success" asp-area="" asp-controller="Account" asp-action="Login">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-success" asp-area="" asp-controller="Account" asp-action="Register">Register</a>
+                            </li>
+                        }
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+           
+            <span class="d-inline-flex align-items-center">
+                <img src="~/images/icons8-space-shuttle-takeoff-solid-96.png" width="25" height="25" class="me-1 rounded-circle" />
+                Speed Company - 
+                &copy; 2026 - Created By Ebtsam Adel Eid
+            </span>
+
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/sweetalert2/sweetalert2.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="https://unpkg.com/medium-zoom/dist/medium-zoom.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

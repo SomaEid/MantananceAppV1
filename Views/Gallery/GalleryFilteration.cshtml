@@ -1,0 +1,150 @@
+﻿  @model List<MantananceAppV1.Models.Gallery>
+
+@{
+    ViewData["Title"] = "Gallery";
+}
+
+<div class="container mt-4">
+    <h3 class="mb-4 text-center">
+        Gallery - @ViewBag.DepartmentName
+    </h3>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-dismissible alert-primary text-center">
+            <strong>
+
+                <span style="font-size:1.3rem;"> ⏳ </span>
+                سوف يتم اضافة الصور في اقرب وقت
+            </strong>
+        </div>
+
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card card-custom shadow-lg border-0" >
+                        <!-- الصورة -->
+                        <img src="@item.ImagePath" class="card-img-top-custom"
+                             data-bs-toggle="modal" 
+                             data-bs-target="#modal@(item.Id)" />
+
+                        <!-- النص -->
+                        <div class="card-body card-body-custom">
+                            <p class="card-text">
+                                @(
+                                    item.Description.Length > 50
+                                    ? item.Description.Substring(0, 50) + "..."
+                                    : item.Description
+                                    )
+                            </p>
+                        </div>
+
+                        <!-- الفوتر -->
+                        <div class="card-footer card-footer-custom">
+                            Added by: @item.Name <br />
+                            <span class="d-inline-flex align-items-center">
+                                <img src="~/images/icons8-space-shuttle-takeoff-solid-96.png" width="25" height="25" class="me-1 rounded-circle" />
+                                Speed Company
+                            </span> <br />
+                            Added at: @item.CreatedAt
+
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a asp-controller="Gallery"
+                                   asp-action="Delete"
+                                   asp-route-id="@item.Id"
+                                   asp-route-department="@item.DepartmentName"
+                                   class="btn btn-danger btn-sm"
+                                   onclick="return confirmDelete(event)">
+                                    🗑 Delete
+                                </a>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Modal لكل صورة -->
+                    <div class="modal fade" id="modal@(item.Id)" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header position-relative">
+                                    <!-- Flex container: العنوان على الشمال و Speed Company على اليمين -->
+                                    <div class="d-flex w-100 justify-content-between align-items-center">
+                                        <!-- العنوان -->
+                                        <h5 class="modal-title mb-0">@item.DepartmentName</h5>
+
+                                        <!-- أيقونة + النص -->
+                                        <div class="d-flex align-items-center">
+                                            <img src="~/images/icons8-space-shuttle-takeoff-solid-96.png"
+                                                 width="25" height="25"
+                                                 class="me-2 rounded-circle" />
+                                            <span>Speed Company</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- زر الإغلاق -->
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+
+                                <div class="modal-body text-center">
+                                    <img src="@item.ImagePath" class="img-fluid modal-img mb-3" />
+
+                                    <p>@item.Description</p>
+
+                                    @{
+                                        var baseUrl = $"{Context.Request.Scheme}://{Context.Request.Host}";
+                                        var imageFullUrl = baseUrl + Url.Content(item.ImagePath);
+                                    }
+
+                                    <!-- زر WhatsApp -->
+                                    <button class="btn btn-success send-whatsapp-btn"
+                                            data-phone="@item.PhoneNumber"
+                                            data-description="@item.Description"
+                                            data-image="@imageFullUrl">
+
+                                        Send Message
+                                    </button>
+                                </div>
+                                <div class="modal-footer">
+                                    <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+</div>
+<script>
+    // هنا القيمة تتحول من Razor (C#) إلى JS
+    var userName = '@User.Identity.Name';
+
+    function confirmDelete(e) {
+        e.preventDefault(); // يمنع الانتقال
+
+        const url = e.currentTarget.getAttribute("href");
+
+        Swal.fire({
+            title: 'هل أنت متأكد؟',
+            text: 'لن يمكنك التراجع بعد الحذف!',
+            icon: 'warning',
+            showCancelButton: true,
+            confirmButtonColor: '#d33',
+            cancelButtonColor: '#3085d6',
+            confirmButtonText: 'نعم، احذف',
+            cancelButtonText: 'إلغاء'
+        }).then((result) => {
+            if (result.isConfirmed) {
+                window.location.href = url; // يكمل على الـ Action
+            }
+        });
+
+        return false;
+    }
+</script>
+

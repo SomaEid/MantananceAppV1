@@ -1,0 +1,325 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MantananceAppV1.bundle.scp.css",
+      "PackagePath": "staticwebassets\\MantananceAppV1.ny53ziz6bc.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\Favicon.png",
+      "PackagePath": "staticwebassets\\Favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\08789aa5-8d5d-428e-ae8b-eb0b0aa8530b.jpg",
+      "PackagePath": "staticwebassets\\images\\08789aa5-8d5d-428e-ae8b-eb0b0aa8530b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\151304c0-c404-4806-b63d-d53ac9de124e.png",
+      "PackagePath": "staticwebassets\\images\\151304c0-c404-4806-b63d-d53ac9de124e.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\631d2ecd-00e5-4324-8c68-88f957cc36cf.PNG",
+      "PackagePath": "staticwebassets\\images\\631d2ecd-00e5-4324-8c68-88f957cc36cf.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\86c96753-ca1a-4685-af2d-f1f671a26f31.png",
+      "PackagePath": "staticwebassets\\images\\86c96753-ca1a-4685-af2d-f1f671a26f31.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\a3642b86-0765-44cd-94a0-8eec1addc7ec.png",
+      "PackagePath": "staticwebassets\\images\\a3642b86-0765-44cd-94a0-8eec1addc7ec.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\b26b8ca5-6746-421c-8fba-ac91d9c8d67c.jpg",
+      "PackagePath": "staticwebassets\\images\\b26b8ca5-6746-421c-8fba-ac91d9c8d67c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\bf3cc0be-c1ca-4630-b08a-d311795e71ea.jpg",
+      "PackagePath": "staticwebassets\\images\\bf3cc0be-c1ca-4630-b08a-d311795e71ea.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\c7d5b2e2-bd6a-42b9-bbec-ee98d8e0b717.png",
+      "PackagePath": "staticwebassets\\images\\c7d5b2e2-bd6a-42b9-bbec-ee98d8e0b717.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\d4e5c22d-4349-4824-9708-548f8721e4f6.jpg",
+      "PackagePath": "staticwebassets\\images\\d4e5c22d-4349-4824-9708-548f8721e4f6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\faf8b5cb-a1b2-4427-9d6c-e0690104e347.png",
+      "PackagePath": "staticwebassets\\images\\faf8b5cb-a1b2-4427-9d6c-e0690104e347.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\images\\icons8-space-shuttle-takeoff-solid-96.png",
+      "PackagePath": "staticwebassets\\images\\icons8-space-shuttle-takeoff-solid-96.png"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\bootswatch\\sandstone\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootswatch\\sandstone\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\sweetalert2\\sweetalert2.min.css",
+      "PackagePath": "staticwebassets\\lib\\sweetalert2\\sweetalert2.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Options\\Desktop\\New folder (2)\\MantananceAppV1\\MantananceAppV1\\wwwroot\\lib\\sweetalert2\\sweetalert2.min.js",
+      "PackagePath": "staticwebassets\\lib\\sweetalert2\\sweetalert2.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MantananceAppV1.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MantananceAppV1.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MantananceAppV1.props",
+      "PackagePath": "build\\MantananceAppV1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MantananceAppV1.props",
+      "PackagePath": "buildMultiTargeting\\MantananceAppV1.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MantananceAppV1.props",
+      "PackagePath": "buildTransitive\\MantananceAppV1.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

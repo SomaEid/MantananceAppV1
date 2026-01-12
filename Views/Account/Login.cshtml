@@ -1,0 +1,81 @@
+﻿@model LoginVM
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<style>
+    .slide-element {
+        transform: translateY(40px);
+        opacity: 0;
+        transition: transform 0.8s ease, opacity 0.8s ease;
+    }
+</style>
+<div class="container my-5">
+    <div class="row justify-content-center align-items-center">
+
+        <!-- الصورة والنص على اليسار -->
+        <div class="col-md-5 d-none d-md-block text-center">
+            <img src="~/Favicon.png" class="img-fluid slide-element" id="loginImage" alt="Login Image" />
+            <h4 class="mt-2 slide-element" id="loginText">Speed Company</h4>
+        </div>
+
+        <!-- الفورم داخل Card -->
+        <div class="col-md-5">
+            <div class="card shadow-lg rounded-4 p-4 slide-element" id="loginFormCard">
+                <h2 class="mb-3 text-center">Login</h2>
+                <hr />
+                <form asp-action="Login">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="UserName" class="form-label fw-semibold"></label>
+                        <input asp-for="UserName" class="form-control" />
+                        <span asp-validation-for="UserName" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Password" class="form-label fw-semibold"></label>
+                        <input asp-for="Password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" asp-for="RememberMe" />
+                        <label class="form-check-label">
+                            @Html.DisplayNameFor(model => model.RememberMe)
+                        </label>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="submit" value="Login" class="btn btn-primary w-100 btn-lg" />
+                    </div>
+
+                    <div class="text-center">
+                        <a asp-action="Register">Create an account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+@section Scripts {
+    <script>
+        window.addEventListener('DOMContentLoaded', (event) => {
+            const elements = document.querySelectorAll('.slide-element');
+
+            elements.forEach((el, index) => {
+                setTimeout(() => {
+                    el.style.transform = 'translateY(0)';
+                    el.style.opacity = '1';
+                }, 200 + index * 200); // كل عنصر يظهر بعد العنصر اللي قبله بمقدار 200ms
+            });
+        });
+    </script>
+
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

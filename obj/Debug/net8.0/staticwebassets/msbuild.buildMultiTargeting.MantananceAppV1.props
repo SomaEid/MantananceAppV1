@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MantananceAppV1.props" />
+</Project>

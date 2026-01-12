@@ -1,0 +1,80 @@
+﻿@using MantananceAppV1.Data
+@model List<ApplicationUser>
+
+@{
+    ViewData["Title"] = "Admins Table";
+}
+
+<div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>List of Admins</h3>
+
+        <!-- زر Add Admin -->
+        <a asp-controller="Role" asp-action="AssignRole"
+           class="btn btn-success btn-lg px-4"
+           style="font-size: 1rem;">
+            <i class="bi bi-person-plus-fill me-2"></i> Add New Admin
+        </a>
+    </div>
+
+  
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            لا يوجد Admins حالياً
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">User Name</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.Count; i++)
+                    {
+                        <tr>
+                            <th scope="row">@(i + 1)</th>
+                            <td>@Model[i].UserName</td>
+                            <td>@Model[i].Email</td>
+                            <td>
+                                <form asp-action="RemoveAdmin" method="post" class="d-inline">
+                                    <input type="hidden" name="userId" value="@Model[i].Id" />
+                                    <button type="submit" class="btn btn-danger btn-sm"
+                                            onclick="return confirm('هل أنت متأكد من إزالة هذا المستخدم من Admin؟');">
+                                        Remove Admin
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <!-- Client-Side Validation -->
+    <partial name="_ValidationScriptsPartial" />
+    @if (TempData["SuccessMessage"] != null)
+    {
+
+        <script>
+            Swal.fire({
+            icon: "success",
+            draggable: true
+            });
+
+            console.log(Swal);
+        </script>
+    }
+}
+
+

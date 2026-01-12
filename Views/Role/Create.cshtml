@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Create Role";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm border-0 rounded-3">
+                <div class="card-body p-4">
+
+                    <h4 class="text-center mb-4">Create New Role</h4>
+
+                    <form asp-action="Create" method="post">
+                        @Html.AntiForgeryToken()
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Role Name</label>
+                            <input name="roleName"
+                                   class="form-control"
+                                   placeholder="Enter role name" />
+                            @Html.ValidationSummary(false, "", new { @class = "text-danger mt-2" })
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success">
+                                Add Role
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Client-Side Validation -->
+    <partial name="_ValidationScriptsPartial" />
+
+    <!-- SweetAlert Success -->
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <script>
+            Swal.fire({
+            icon: "success",
+            draggable: true
+            });
+
+            console.log(Swal);
+        </script>
+    }
+}

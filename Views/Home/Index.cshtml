@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container my-5">
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-lg border-0 rounded-3 hover-shadow p-3 d-flex flex-column">
+                <h5 class="card-title card-title-fixed">صيانه غلايات</h5>
+                <p class="card-text card-text-fixed">جاز و سولار / بخارية (مياه و زيت)</p>
+                <a asp-controller="Gallery"
+                   asp-action="GalleryFilteration"
+                   asp-route-department="صيانه غلايات"
+                   class="btn btn-primary btn-sm mt-auto">
+                    Go To Gallery
+                </a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-lg border-0 rounded-3 hover-shadow p-3 d-flex flex-column">
+                <h5 class="card-title card-title-fixed"> نيو ماتيك | Compersor صيانة </h5>
+                <p class="card-text card-text-fixed">بجميع انواعها</p>
+
+                <a asp-controller="Gallery"
+                   asp-action="GalleryFilteration"
+                   asp-route-department="نيو ماتيك | Compersor صيانة"
+                   class="btn btn-primary btn-sm mt-auto">
+                    Go To Gallery
+                </a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-lg border-0 rounded-3 hover-shadow p-3 d-flex flex-column">
+                <h5 class="card-title card-title-fixed">صيانة المولدات و ميكانيكا المصانع</h5>
+                <p class="card-text card-text-fixed">&nbsp;</p>
+
+                <a asp-controller="Gallery"
+                   asp-action="GalleryFilteration"
+                   asp-route-department="صيانة المولدات و ميكانيكا المصانع"
+                   class="btn btn-primary btn-sm mt-auto">
+                    Go To Gallery
+                </a>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-lg border-0 rounded-3 hover-shadow p-3 d-flex flex-column">
+                <h5 class="card-title card-title-fixed">صيانة لوحات الكنترول</h5>
+                <p class="card-text card-text-fixed">&nbsp;</p>
+
+
+                <a asp-controller="Gallery"
+                   asp-action="GalleryFilteration"
+                   asp-route-department="صيانة لوحات الكنترول"
+                   class="btn btn-primary btn-sm mt-auto">
+                    Go To Gallery
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-lg border-0 rounded-3 hover-shadow p-3 d-flex flex-column">
+                <h5 class="card-title card-title-fixed">توريدات عمومية</h5>
+                <p class="card-text card-text-fixed">&nbsp;</p>
+                <a asp-controller="Gallery"
+                   asp-action="GalleryFilteration"
+                   asp-route-department="توريدات عمومية"
+                   class="btn btn-primary  btn-sm mt-auto">
+                    Go To Gallery
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
